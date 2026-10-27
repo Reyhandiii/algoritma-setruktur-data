@@ -1,0 +1,8 @@
+a = 5j
+b = 10j
+c = a + b
+
+print(a, '+',b,'=',c)
+print('tipe dari a:',type(a))
+print('tipe dari b:',type(b))
+print('tipe dari c:',type(c))

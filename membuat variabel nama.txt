@@ -1,0 +1,60 @@
+nama ='Reyhandi'
+usia = 19
+sudah_menikah = True
+
+print('nama:',nama)
+print('usia:',usia)
+print('sudah menikah:',sudah_menikah)
+
+print('c:',)
+
+d = e = f = 10
+
+print('d:',d)
+print('e:',e)
+print('f:',f)
+
+panjang = 5
+lebar = 10.5
+luas = panjang * lebar
+
+print(panjang, '*', lebar,'=',luas)
+print("tipe dari variabel panjang:",type(panjang))
+print("tipe dari variabel lebar:",type(lebar))
+print("tipe dari variabel luas:",type(luas))
+
+a = 5j
+b = 10j
+c = a + b
+
+print(a, '+',b,'=',c)
+print('tipe dari a:',type(a))
+print('tipe dari b:',type(b))
+print('tipe dari c:',type(c))
+
+nama_depan = "Reyhan"
+nama_belakang = 'di'
+nama_lengkap = nama_depan + ' '+ nama_belakang
+usia = '19'
+alamat ='sungaiselan'
+kata_mutiara = "don't judge a book by it's cover"
+
+print(nama_lengkap,'('+ usia + ')',',','dari',alamat,',kata mutiara:',kata_mutiara)
+print ('\nTipe dari nama_lengkap:',type(nama_lengkap))
+print('tipe dari usia:',type(usia))
+print('tipe dari alamat:',type(alamat))
+print('tipe dari kata_mutiara:',(kata_mutiara))
+
+      # penjumlahan dua data numerik
+print(5 + 5)# output 10
+
+# penjumlahan dua data string
+print('5'+'5')# output 55
+
+saya_orang_indonesia = True
+saya_adalah_robot = False
+
+print('apakah saya orang indonesia?',saya_orang_indonesia)
+print('apakah saya adalah robot?',saya_adalah_robot)
+print('tipe saya_ adalah orang_indonesia',type(saya_orang_indonesia))
+print('tipe dari saya_adalah_robot',type(saya_adalah_robot))
