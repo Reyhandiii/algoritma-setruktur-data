@@ -1,0 +1,7 @@
+listkota = [
+    'Jakarta', 'Surabaya','Depok','Bekasi','Solo',
+    'Jpgjakarta','Semarang','Makasar'
+]
+
+for kota in listkota:
+    print(kota)
